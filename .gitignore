@@ -21,3 +21,10 @@ coverage/
 *.tgz
 *.log
 *.pid
+.angular/
+.angular-cli.json
+.angular.json
+.angular/
+.angular-cache/
+.angular-build/
+.angular-devkit/
