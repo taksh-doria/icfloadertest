@@ -1,0 +1,15 @@
+<div class="toolbar">
+  <input type="file" accept=".ifc" (change)="onIfcFileSelected($event)">
+  <span class="status">{{ status }}</span>
+</div>
+
+<div class="viewer-shell">
+  <canvas #ifcCanvas (click)="onCanvasClick($event)"></canvas>
+
+  <aside class="property-panel" *ngIf="selectedExpressId !== null">
+    <h3>Selected Element</h3>
+    <div class="meta">ExpressID: {{ selectedExpressId }}</div>
+    <div class="meta">Type: {{ selectedIfcType }}</div>
+    <pre>{{ selectedPropertiesJson }}</pre>
+  </aside>
+</div>

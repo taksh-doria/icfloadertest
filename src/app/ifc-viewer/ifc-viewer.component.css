@@ -1,0 +1,68 @@
+:host {
+  display: block;
+}
+
+.toolbar {
+  align-items: center;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+  padding: 10px;
+}
+
+.status {
+  color: #444;
+  font-size: 14px;
+}
+
+canvas {
+  background: #e9edf2;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  display: block;
+  height: 72vh;
+  width: 100%;
+}
+
+.viewer-shell {
+  position: relative;
+}
+
+.property-panel {
+  background: rgba(255, 255, 255, 0.95);
+  border: 1px solid #d5d5d5;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16);
+  max-height: 60vh;
+  overflow: auto;
+  padding: 10px;
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  width: min(380px, calc(100% - 24px));
+}
+
+.property-panel h3 {
+  font-size: 14px;
+  margin: 0 0 6px;
+}
+
+.meta {
+  color: #444;
+  font-size: 12px;
+  margin-bottom: 4px;
+}
+
+.property-panel pre {
+  background: #f6f7f8;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  font-size: 11px;
+  margin: 8px 0 0;
+  overflow: auto;
+  padding: 8px;
+  white-space: pre-wrap;
+}
